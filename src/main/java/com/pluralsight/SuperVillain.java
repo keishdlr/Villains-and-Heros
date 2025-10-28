@@ -12,7 +12,11 @@ import java.util.Random;
             this.experiencePoints = powerLevel;
         }
 
-    @Override
+        public SuperVillain(String enigma, int health) {
+            super(name, health);
+        }
+
+        @Override
     public void fight(SuperPerson opponent){
         //generate a random number of damage to do
         Random rand = new Random();
