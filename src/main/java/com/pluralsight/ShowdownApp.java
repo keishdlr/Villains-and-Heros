@@ -73,16 +73,15 @@ public class ShowdownApp {
         System.out.println("Before fighting " + villain1.getName() + " has " + villain1.getHealth() + " health");
         System.out.println("Before fighting " + villain2.getName() + " has " + villain2.getHealth() + " health");
 
-        hero1.fight((villain1));
-        hero2.fight(villain2);
+        while (hero1.isAlive() && hero2.isAlive() && villain1.isAlive() && villain2.isAlive()){
+            hero1.fight((villain1));
+            hero2.fight(villain2);
 
         //print out some stats
         System.out.println("After fighting " + hero1.getName() + " has " + hero1.getHealth() + " health");
         System.out.println("After fighting " + hero2.getName() + " has " + hero2.getHealth() + " health");
         System.out.println("After fighting " + villain1.getName() + " has " + villain1.getHealth() + " health");
         System.out.println("After fighting " + villain2.getName() + " has " + villain2.getHealth() + " health");
+        }
     }
-
-
-
 }
