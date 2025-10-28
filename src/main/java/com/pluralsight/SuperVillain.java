@@ -12,8 +12,8 @@ import java.util.Random;
             this.experiencePoints = powerLevel;
         }
 
-        public SuperVillain(String enigma, int health) {
-            super(name, health);
+        public SuperVillain(String name, int health) {
+            super( name,health);
         }
 
         @Override
@@ -23,7 +23,7 @@ import java.util.Random;
         //return a whole number between 0 and 101 inclusive of the 0 but not the 101 (0-100)
         int baseDamage = rand.nextInt(101);
 
-        //lets make the total damage interesting by taking into account our experiencePoints
+        //let's make the total damage interesting by taking into account our experiencePoints
         int totalDamage = baseDamage + this.experiencePoints;
 
         //determine if we missed or hit based on the baseDamage
